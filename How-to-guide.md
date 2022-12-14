@@ -36,31 +36,39 @@ Keyboard: press `r` after selecting the track (`0-9`)
 
 ### Toggling input monitoring
 
-_coming soon_
+Click the headphones icon on the track you'd like to monitor. You don't need to be armed for recording to monitor the input.
+
+Keyboard: press `i` after track is selected
 
 ### Toggling muting
 
-_coming soon_
+Click the `M` icon on the track you'd like to mute.
+
+Keyboard: press `m` after track is selected
 
 ### Adjusting volume
 
-_coming soon_
+Slide the volume control left or right
 
 ### Renaming tack
 
-_coming soon_
+Click on the track name and enter the new name
+
+Keyboard: press `n` after track is selected
 
 ### Changing input
 
-_coming soon_
+Select a different input option from the dropdown menu.
 
 ### Deleting a track
 
-_coming soon_
+Click the `X` icon, and then click again to confirm that you want to delete the track
 
 ### Re-recording
 
-_coming soon_
+Simply arm the track for recording again, and it's contents will be overwritten
+
+Keyboard: press `r` after track is selected
 
 ## Adding new tracks
 
@@ -74,5 +82,5 @@ Click the button that says "Download stems" in the lower right. This will downlo
 
 ## Recording a performance / session
 
-
+Press the massive circle button in the bottom center. When you click it again to turn it off, it will automatically download the recorded wav file to your computer.
 
