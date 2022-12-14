@@ -84,3 +84,10 @@ Click the button that says "Download stems" in the lower right. This will downlo
 
 Press the massive circle button in the bottom center. When you click it again to turn it off, it will automatically download the recorded wav file to your computer.
 
+## Enable dark mode
+
+Dark mode will automatically be enabled if your system preferences are set to prefer dark mode.
+
+- [Enable dark mode on Mac](https://support.apple.com/en-us/HT208976)
+- [Enable dark mode on Windows](https://support.microsoft.com/en-us/windows/change-colors-in-windows-d26ef4d6-819a-581c-1581-493cfcc005fe)
+- [Enable dark mode on Ubuntu](https://vitux.com/how-to-enable-dark-mode-in-ubuntu-20-04-lts/)
